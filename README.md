@@ -1,6 +1,6 @@
 # Awesome AI Dev Tools
 
-![Last commit](https://img.shields.io/github/last-commit/shvyac/awesome-ai-dev-tools?style=flat)
+![](https://shvyac.github.io/b/shvyac/awesome-ai-dev-tools.svg)
 
 A curated list of AI-powered developer tools: terminals and networking, coding agents, code review, and Git clients.
 

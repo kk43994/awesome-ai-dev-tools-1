@@ -1,6 +1,6 @@
 # Awesome AI 開発ツール
 
-![Last commit](https://img.shields.io/github/last-commit/shvyac/awesome-ai-dev-tools?style=flat)
+![](https://shvyac.github.io/b/shvyac/awesome-ai-dev-tools.svg)
 
 AI を活用した開発者向けツールのキュレーションリスト。ターミナル・ネットワーク、コーディングエージェント、コードレビュー、Git クライアントを集めています。
 
