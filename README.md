@@ -35,6 +35,7 @@ Badges show GitHub stats — ⭐ stars, latest release date (YYYY/MM/DD) and las
 - [Git Tower](https://www.git-tower.com/) - Powerful Git client for Mac and Windows. *(closed source)*
 - [Cursor](https://cursor.com/) - AI coding agent and editor with desktop, CLI, and cloud agents. *(closed source)*
 - [ProPR](https://propr.dev/) - Self-hosted software factory that runs coding agents in parallel in separate Docker containers and Git worktrees and opens reviewable pull requests from GitHub issues. *(open source, Apache-2.0)* ([GitHub](https://github.com/integry/propr))
+- [claude-kk](https://github.com/kk43994/claude-kk) ![](https://shvyac.github.io/b/kk43994/claude-kk.svg) - Desktop client that sets up a local Claude Code environment in one click; users sign in with their own Anthropic account, and no account or API endpoint is provided.
 
 ---
 
